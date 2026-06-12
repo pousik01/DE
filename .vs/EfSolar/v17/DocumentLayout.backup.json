@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\tovarcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\tovarcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\ordercu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\ordercu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\efsolar\\tovars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\tovars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\ordercu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\ordercu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\efsolar\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\tovars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\tovars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\efsolar\\ordercu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\ordercu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\efsolar\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\models\\invalidrealeasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\models\\invalidrealeasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\efsolar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\efsolar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\efsolar\\tovarcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\tovarcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\tovars.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\tovars.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|c:\\users\\pc\\downloads\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u0430\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0434\u044D\\\u043F\u0440\u0438\u043B_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026\\\u043F\u0443\\\u043C\u043E\u0434\u0443\u043B\u044C 1\\\u043F\u0440\u0438\u043B_2_\u043E\u0437_\u043A\u043E\u0434 09.02.07-2-2026-\u043C1\\solutions\\efsolar\\efsolar\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{9D8BCB1B-028B-40D5-B7FD-3CACDCDF0459}|EfSolar\\EfSolar.csproj|solutionrelative:efsolar\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\main.cs",
+              "RelativeDocumentMoniker": "EfSolar\\main.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\main.cs [Design]",
+              "RelativeToolTip": "EfSolar\\main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:05:45.485Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\main.cs",
+              "RelativeDocumentMoniker": "EfSolar\\main.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\main.cs",
+              "RelativeToolTip": "EfSolar\\main.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswDcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:10:24.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "tovars.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.cs",
+              "RelativeDocumentMoniker": "EfSolar\\tovars.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.cs",
+              "RelativeToolTip": "EfSolar\\tovars.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:34:23.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "tovars.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.cs",
+              "RelativeDocumentMoniker": "EfSolar\\tovars.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EfSolar\\tovars.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T19:02:20.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "orderCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.cs",
+              "RelativeDocumentMoniker": "EfSolar\\orderCU.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EfSolar\\orderCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:34:29.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "orderCU.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.cs",
+              "RelativeDocumentMoniker": "EfSolar\\orderCU.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.cs",
+              "RelativeToolTip": "EfSolar\\orderCU.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAGoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:14:48.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orders.cs",
+              "RelativeDocumentMoniker": "EfSolar\\orders.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EfSolar\\orders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:29:00.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "orders.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orders.cs",
+              "RelativeDocumentMoniker": "EfSolar\\orders.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orders.cs",
+              "RelativeToolTip": "EfSolar\\orders.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwD8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T19:50:22.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "orderCU.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.Designer.cs",
+              "RelativeDocumentMoniker": "EfSolar\\orderCU.Designer.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\orderCU.Designer.cs",
+              "RelativeToolTip": "EfSolar\\orderCU.Designer.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAgwEUBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:13:17.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tovarCU.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovarCU.cs",
+              "RelativeDocumentMoniker": "EfSolar\\tovarCU.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovarCU.cs",
+              "RelativeToolTip": "EfSolar\\tovarCU.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwGMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T19:17:00.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "tovars.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.Designer.cs",
+              "RelativeDocumentMoniker": "EfSolar\\tovars.Designer.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovars.Designer.cs",
+              "RelativeToolTip": "EfSolar\\tovars.Designer.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAApwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T19:01:39.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "EfSolar\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Properties\\Resources.resx",
+              "RelativeToolTip": "EfSolar\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-06-11T18:40:13.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EfSolar.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\EfSolar.csproj",
+              "RelativeDocumentMoniker": "EfSolar\\EfSolar.csproj",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\EfSolar.csproj",
+              "RelativeToolTip": "EfSolar\\EfSolar.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T18:38:44.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "tovarCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovarCU.cs",
+              "RelativeDocumentMoniker": "EfSolar\\tovarCU.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\tovarCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EfSolar\\tovarCU.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T18:29:43.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Auth.cs",
+              "RelativeDocumentMoniker": "EfSolar\\Auth.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Auth.cs",
+              "RelativeToolTip": "EfSolar\\Auth.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:04:24.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InvalidRealeaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Models\\InvalidRealeaseContext.cs",
+              "RelativeDocumentMoniker": "EfSolar\\Models\\InvalidRealeaseContext.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Models\\InvalidRealeaseContext.cs",
+              "RelativeToolTip": "EfSolar\\Models\\InvalidRealeaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:03:10.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Auth.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Auth.cs",
+              "RelativeDocumentMoniker": "EfSolar\\Auth.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u0414\u042D\\\u041F\u0440\u0438\u043B_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026\\\u041F\u0423\\\u041C\u043E\u0434\u0443\u043B\u044C 1\\\u041F\u0440\u0438\u043B_2_\u041E\u0417_\u041A\u041E\u0414 09.02.07-2-2026-\u041C1\\solutions\\EfSolar\\EfSolar\\Auth.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EfSolar\\Auth.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:48:51.851Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
